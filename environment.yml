@@ -9,8 +9,6 @@ dependencies:
   - xarray
   - geopandas
   - matplotlib
-  - pycountry
-  - pyarrow
   - cartopy
   - regionmask
   - scipy
