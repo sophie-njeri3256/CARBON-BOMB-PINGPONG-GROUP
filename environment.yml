@@ -8,6 +8,7 @@ dependencies:
   - openpyxl        # needed by pandas to read .xlsx files
   - xarray
   - geopandas
+  - pycountry
   - matplotlib
   - cartopy
   - regionmask

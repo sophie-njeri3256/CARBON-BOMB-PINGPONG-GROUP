@@ -5,9 +5,9 @@
 
 Author(s): JULIA REHIARA, SOPHIE GITAU AND CLAIRE GRANDADAM
 
-### What this respository is about:
+### What this repository is about:
 
-Carbon bombs are the 425 largest fossil fuel extraction projects in the world, each able to emit at least 1 GtCO if its reserves are fully extracted and burned \[1]. The 2025 update of the database \[2] gives a combined potential of about 912 GtCO, more than seven times the remaining 1.5 °C carbon budget (130 GtCO). The largest single project, the Permian Delaware Tight shale oil and gas field (Texas, USA), still contains about 23 GtCO.
+Carbon bombs are the 425 largest fossil fuel extraction projects in the world, each able to emit at least 1 GtCO₂ if its reserves are fully extracted and burned \[1]. The 2025 update of the database \[2] gives a combined potential of about 912 GtCO₂, more than seven times the remaining 1.5 °C carbon budget (130 GtCO₂). The largest single project, the Permian Delaware Tight shale oil and gas field (Texas, USA), still contains about 23 GtCO₂.
 
 The code presented here makes it possible to extract and process data on carbon bomb location, status, and emissions as well as data on climate hazards resulting from potential emissions and how they are likely to affect different birth cohorts.
 
