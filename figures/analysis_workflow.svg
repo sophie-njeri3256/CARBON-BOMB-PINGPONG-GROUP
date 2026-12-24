@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Carbon bombs analysis workflow</title>
+  <desc id="desc">Four-stage workflow from data preparation through project exploration, exposure mapping, and comparison.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#59636e"/>
+    </marker>
+    <style>
+      .panel { rx: 18; ry: 18; stroke-width: 2; }
+      .title { font: 700 25px Arial, sans-serif; fill: #202124; }
+      .node { rx: 10; ry: 10; stroke-width: 2; }
+      .node-text { font: 600 17px Arial, sans-serif; fill: #202124; text-anchor: middle; }
+      .arrow { fill: none; stroke: #59636e; stroke-width: 3; marker-end: url(#arrow); }
+      .phase-arrow { fill: none; stroke: #59636e; stroke-width: 4; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1080" fill="#ffffff"/>
+  <text x="800" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#202124">Carbon bombs analysis workflow</text>
+
+  <g>
+    <rect class="panel" x="20" y="90" width="370" height="930" fill="#f3f7fd" stroke="#6c8ebf"/>
+    <text class="title" x="205" y="135" text-anchor="middle">A · Prepare data</text>
+    <rect class="node" x="45" y="165" width="320" height="82" fill="#dae8fc" stroke="#6c8ebf"/>
+    <text class="node-text" x="205" y="200"><tspan x="205">0 · Setup</tspan><tspan x="205" dy="24">Libraries and folders</tspan></text>
+    <rect class="node" x="45" y="285" width="320" height="82" fill="#dae8fc" stroke="#6c8ebf"/>
+    <text class="node-text" x="205" y="320"><tspan x="205">1 · Read coal sheet</tspan><tspan x="205" dy="24">Laridon 2025 Excel</tspan></text>
+    <rect class="node" x="45" y="405" width="320" height="82" fill="#dae8fc" stroke="#6c8ebf"/>
+    <text class="node-text" x="205" y="451">2 · Add coal project status</text>
+    <rect class="node" x="45" y="525" width="320" height="82" fill="#dae8fc" stroke="#6c8ebf"/>
+    <text class="node-text" x="205" y="571">3 · Add oil and gas projects</text>
+    <rect class="node" x="45" y="645" width="320" height="82" fill="#dae8fc" stroke="#6c8ebf"/>
+    <text class="node-text" x="205" y="680"><tspan x="205">4 · Merge IDs and 'new' flag</tspan><tspan x="205" dy="24">Kühne 2022 Excel</tspan></text>
+    <rect class="node" x="45" y="765" width="320" height="82" fill="#dae8fc" stroke="#6c8ebf"/>
+    <text class="node-text" x="205" y="800"><tspan x="205">5 · Build dataset, 425 projects</tspan><tspan x="205" dy="24">ds_carbon_bombs.pkl</tspan></text>
+    <path class="arrow" d="M205,247 V285"/>
+    <path class="arrow" d="M205,367 V405"/>
+    <path class="arrow" d="M205,487 V525"/>
+    <path class="arrow" d="M205,607 V645"/>
+    <path class="arrow" d="M205,727 V765"/>
+  </g>
+
+  <g>
+    <rect class="panel" x="410" y="90" width="370" height="930" fill="#fffbf0" stroke="#d6b656"/>
+    <text class="title" x="595" y="135" text-anchor="middle">B · Explore projects</text>
+    <rect class="node" x="435" y="165" width="320" height="82" fill="#fff2cc" stroke="#d6b656"/>
+    <text class="node-text" x="595" y="200"><tspan x="595">6 · Top 20 projects</tspan><tspan x="595" dy="24">Output: figure</tspan></text>
+    <rect class="node" x="435" y="285" width="320" height="82" fill="#fff2cc" stroke="#d6b656"/>
+    <text class="node-text" x="595" y="320"><tspan x="595">7 · Coal vs oil and gas</tspan><tspan x="595" dy="24">Output: figure</tspan></text>
+    <rect class="node" x="435" y="405" width="320" height="82" fill="#fff2cc" stroke="#d6b656"/>
+    <text class="node-text" x="595" y="440"><tspan x="595">8 · Top 20 coal, by status</tspan><tspan x="595" dy="24">Output: figure</tspan></text>
+    <rect class="node" x="435" y="525" width="320" height="82" fill="#fff2cc" stroke="#d6b656"/>
+    <text class="node-text" x="595" y="560"><tspan x="595">9 · Top 20 oil and gas</tspan><tspan x="595" dy="24">Output: figure</tspan></text>
+    <rect class="node" x="435" y="645" width="320" height="82" fill="#fff2cc" stroke="#d6b656"/>
+    <text class="node-text" x="595" y="680"><tspan x="595">10 · Top 20 countries</tspan><tspan x="595" dy="24">Shown, not saved</tspan></text>
+    <path class="arrow" d="M595,247 V285"/>
+    <path class="arrow" d="M595,367 V405"/>
+    <path class="arrow" d="M595,487 V525"/>
+    <path class="arrow" d="M595,607 V645"/>
+  </g>
+
+  <g>
+    <rect class="panel" x="800" y="90" width="370" height="930" fill="#faf5fb" stroke="#9673a6"/>
+    <text class="title" x="985" y="135" text-anchor="middle">C · Map exposure, born 2025</text>
+    <rect class="node" x="825" y="165" width="320" height="82" fill="#e1d5e7" stroke="#9673a6"/>
+    <text class="node-text" x="985" y="192"><tspan x="985">11 · Combine 39 birth years</tspan><tspan x="985" dy="22">Permian Delaware Tight files</tspan><tspan x="985" dy="22">Output: 2 .pkl files</tspan></text>
+    <rect class="node" x="825" y="285" width="320" height="82" fill="#e1d5e7" stroke="#9673a6"/>
+    <text class="node-text" x="985" y="320"><tspan x="985">12 · Prepare maps</tspan><tspan x="985" dy="24">Country borders</tspan></text>
+    <rect class="node" x="825" y="405" width="320" height="82" fill="#e1d5e7" stroke="#9673a6"/>
+    <text class="node-text" x="985" y="440"><tspan x="985">13 · Regional maps, 6 hazards</tspan><tspan x="985" dy="24">Output: 2 figures</tspan></text>
+    <rect class="node" x="825" y="525" width="320" height="82" fill="#e1d5e7" stroke="#9673a6"/>
+    <text class="node-text" x="985" y="560"><tspan x="985">14 · Country maps, 6 hazards</tspan><tspan x="985" dy="24">Output: 2 figures</tspan></text>
+    <path class="arrow" d="M985,247 V285"/>
+    <path class="arrow" d="M985,367 V405"/>
+    <path class="arrow" d="M985,487 V525"/>
+  </g>
+
+  <g>
+    <rect class="panel" x="1190" y="90" width="390" height="930" fill="#f5faf4" stroke="#82b366"/>
+    <text class="title" x="1385" y="135" text-anchor="middle">D · Compare and check</text>
+    <rect class="node" x="1225" y="165" width="320" height="82" fill="#d5e8d4" stroke="#82b366"/>
+    <text class="node-text" x="1385" y="200"><tspan x="1385">15 · World: born 1950 to 2025</tspan><tspan x="1385" dy="24">Output: figure</tspan></text>
+    <rect class="node" x="1225" y="285" width="320" height="82" fill="#d5e8d4" stroke="#82b366"/>
+    <text class="node-text" x="1385" y="320"><tspan x="1385">16 · Regions: heatwaves by cohort</tspan><tspan x="1385" dy="24">Output: figure</tspan></text>
+    <rect class="node" x="1225" y="405" width="320" height="82" fill="#d5e8d4" stroke="#82b366"/>
+    <text class="node-text" x="1385" y="440"><tspan x="1385">17 · Uncertainty: mean, median, 90% CI</tspan><tspan x="1385" dy="24">Output: figure and table</tspan></text>
+    <path class="arrow" d="M1385,247 V285"/>
+    <path class="arrow" d="M1385,367 V405"/>
+  </g>
+
+  <path class="phase-arrow" d="M390,805 H410"/>
+  <path class="phase-arrow" d="M780,805 H800"/>
+  <path class="phase-arrow" d="M1170,805 H1190"/>
+</svg>
